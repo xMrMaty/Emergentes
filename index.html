@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Academic Curator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="brand">
+            <h1 class="text-yellow">Academic Curator</h1>
+            <p>Ingeniería Civil Informática</p>
+        </div>
+        
+        <nav class="menu">
+            <a href="index.html" class="menu-btn active">💬 Chat del Asistente IA</a>
+            <a href="avance.html" class="menu-btn">📊 Panel de Currículo</a>
+            <a href="planificador.html" class="menu-btn">📅 Planificador de Horarios</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="new-session-btn">➕ Nueva Sesión de Investigación</button>
+            <div class="sidebar-footer-menu">
+                <a href="#" class="footer-link">⚙️ Configuración</a>
+                <a href="#" class="footer-link">💬 Soporte</a>
+            </div>
+            <div class="student-profile">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23888'/%3E%3C/svg%3E" alt="Perfil">
+                <span>Perfil del Estudiante</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="content">
+        <div class="top-bar">
+            <div class="search-section">
+                <input type="text" class="search-input" placeholder="Buscar reglamentos, cursos...">
+                <span class="search-icon">🔍</span>
+            </div>
+            <div class="top-bar-controls">
+                <button class="notification-btn">🔔</button>
+                <div class="profile-circle">👤</div>
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+            <aside class="history-sidebar">
+                <div class="history-header">
+                    <h3>HISTORIAL</h3>
+                </div>
+                <div class="history-items">
+                </div>
+            </aside>
+
+            <section class="main-chat">
+                <div class="chat-header">
+                    <h2>SESIÓN DE INVESTIGACIÓN ACADÉMICA - HOOT</h2>
+                </div>
+
+                <div class="chat-container">
+                </div>
+
+                <div class="chat-input-area">
+                    <input type="text" id="userInput" placeholder="Pregunta sobre reglamentos académicos, prerequisitos o horarios...">
+                    <button class="send-btn">➤</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
